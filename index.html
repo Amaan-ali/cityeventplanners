@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>City Event Planners | Delhi NCR</title>
+  <meta name="description" content="35+ years of crafting weddings, milestone gatherings, and corporate events across Delhi NCR. Explore ideas and request a custom quotation." />
+  <style>
+    :root {
+      --navy: #1b2238;
+      --magenta: #c9206f;
+      --coral: #f0544f;
+      --amber: #f59e0b;
+      --bg: #f8f9fc;
+      --card: #ffffff;
+      --text: #22283a;
+      --muted: #5d6478;
+      --border: #e5e8f0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--navy);
+    }
+    .brand img {
+      height: 44px;
+      width: auto;
+      border-radius: 6px;
+      object-fit: contain;
+    }
+    .brand-text strong {
+      display: block;
+      font-size: 1.1rem;
+      line-height: 1.1;
+    }
+    .brand-text span {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--magenta); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease, background 0.2s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--magenta), var(--coral));
+      color: #fff;
+    }
+    .btn-primary:hover { opacity: 0.93; }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid var(--navy);
+      color: var(--navy);
+    }
+    .btn-outline:hover { background: var(--navy); color: #fff; }
+    .btn-whatsapp {
+      background: #25d366;
+      color: #0b2e16;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #2a1d42 60%, #4b1d45 100%);
+      color: #fff;
+      padding: 4.5rem 1.25rem 4rem;
+      text-align: center;
+    }
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.2);
+      color: #ffd166;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+      letter-spacing: 0.04em;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.08rem;
+      color: rgba(255, 255, 255, 0.86);
+      margin-bottom: 1.8rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+    .stats {
+      max-width: 900px;
+      margin: 2.8rem auto 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 1rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.5rem;
+      color: #ffd166;
+    }
+    .stat span {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* Sections */
+    section {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 4rem 1.25rem;
+    }
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2rem;
+    }
+    .section-head h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+    .section-head p { color: var(--muted); }
+
+    /* Filters */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+    }
+    .filter-btn {
+      padding: 0.5rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--navy);
+      font-weight: 500;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .filter-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.4rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 16px rgba(27, 34, 56, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(27, 34, 56, 0.08);
+    }
+    .card.selected {
+      border-color: var(--magenta);
+      box-shadow: 0 0 0 2px rgba(201, 32, 111, 0.2);
+    }
+    .card img {
+      width: 100%;
+      height: 215px;
+      object-fit: cover;
+      background: #e9ecf4;
+    }
+    .card-body {
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--magenta);
+      background: rgba(201, 32, 111, 0.09);
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.55rem;
+    }
+    .card h3 {
+      font-size: 1.15rem;
+      color: var(--navy);
+      margin-bottom: 0.4rem;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .select-btn {
+      width: 100%;
+      padding: 0.6rem;
+      border-radius: 8px;
+      border: 1.5px solid var(--magenta);
+      background: #fff;
+      color: var(--magenta);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .card.selected .select-btn {
+      background: var(--magenta);
+      color: #fff;
+    }
+
+    /* Quote Section */
+    .quote-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 2rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 8px 28px rgba(27, 34, 56, 0.05);
+    }
+    .contact-info h3 {
+      color: var(--navy);
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+    }
+    .contact-info p {
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+    .info-item {
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .info-item strong {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .info-item a, .info-item span {
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .selected-box {
+      margin-top: 1.2rem;
+      padding: 0.9rem;
+      background: var(--bg);
+      border-radius: 10px;
+      border: 1px dashed var(--magenta);
+      font-size: 0.9rem;
+    }
+    .selected-box ul {
+      margin: 0.4rem 0 0 1.2rem;
+      color: var(--navy);
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .full { grid-column: 1 / -1; }
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.3rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      border: 1px solid #d5dae6;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--magenta);
+    }
+    textarea { min-height: 100px; resize: vertical; }
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.82);
+      text-align: center;
+      padding: 2rem 1.25rem;
+      font-size: 0.9rem;
+    }
+    footer a { color: #ffd166; text-decoration: none; }
+
+    @media (max-width: 820px) {
+      .nav-links a:not(.btn) { display: none; }
+      .quote-wrap { grid-template-columns: 1fr; padding: 1.35rem; }
+      form { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav">
+      <a href="#" class="brand">
+        <!-- Save your logo as logo.jpg in the same folder as index.html -->
+        <img src="logo.jpg" alt="City Event Planners Logo" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <strong>City Event Planners</strong>
+          <span>Delhi NCR</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#ideas">Event Ideas</a>
+        <a href="#about">About</a>
+        <a href="#quote" class="btn btn-primary">Get Quotation</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="badge">35+ Years of Excellence in Delhi NCR</div>
+      <h1>Timeless Weddings &amp; Unforgettable Events</h1>
+      <p>Browse our curated wedding, reception, and celebration ideas. Pick the themes you love and receive a customized quotation straight from our team.</p>
+      <div class="hero-actions">
+        <a href="#ideas" class="btn btn-primary">Explore Event Ideas</a>
+        <a href="#quote" class="btn btn-outline" style="border-color:#fff;color:#fff;">Request a Quotation</a>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <strong>35+</strong>
+          <span>Years in Delhi</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Custom Quotations</span>
+        </div>
+        <div class="stat">
+          <strong>Delhi NCR</strong>
+          <span>End-to-End Planning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Ideas Gallery -->
+  <section id="ideas">
+    <div class="section-head">
+      <h2>Explore Event &amp; Wedding Ideas</h2>
+      <p>Select one or more concepts below to automatically attach them to your quotation request.</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Ideas</button>
+      <button class="filter-btn" data-filter="wedding">Weddings</button>
+      <button class="filter-btn" data-filter="reception">Receptions</button>
+      <button class="filter-btn" data-filter="celebration">Corporate &amp; Parties</button>
+    </div>
+
+    <div class="grid" id="ideasGrid"></div>
+  </section>
+
+  <!-- About -->
+  <section id="about" style="padding-top: 1rem;">
+    <div class="section-head">
+      <h2>Why City Event Planners?</h2>
+      <p>With over 35 years of on-ground experience in Delhi, we bring trusted vendor networks, thoughtful décor curation, and transparent quotation estimates tailored to your guest count, venue, and budget.</p>
+    </div>
+  </section>
+
+  <!-- Quotation Section -->
+  <section id="quote" style="padding-top: 1rem;">
+    <div class="quote-wrap">
+      <div class="contact-info">
+        <h3>Request Your Custom Quotation</h3>
+        <p>Tell us your event details and send it directly via WhatsApp or Email. We will get back to you with a tailored quotation.</p>
+
+        <div class="info-item">
+          <strong>Company</strong>
+          <span>City Event Planners (Delhi NCR)</span>
+        </div>
+        <div class="info-item">
+          <strong>Experience</strong>
+          <span>35 Years in Delhi</span>
+        </div>
+        <div class="info-item">
+          <strong>Phone / WhatsApp</strong>
+          <a href="tel:+919871987893">+91 98719 87893</a>
+        </div>
+        <div class="info-item">
+          <strong>Email</strong>
+          <a href="mailto:support.cityeventplanners@gmail.com">support.cityeventplanners@gmail.com</a>
+        </div>
+
+        <div class="selected-box" id="selectedSummary">
+          <strong>Selected Event Ideas:</strong>
+          <p id="noSelectionText" style="margin:0.35rem 0 0;color:var(--muted);">None selected yet. Click any card above to add it.</p>
+          <ul id="selectedList"></ul>
+        </div>
+      </div>
+
+      <form id="quoteForm">
+        <div>
+          <label for="name">Your Name *</label>
+          <input type="text" id="name" placeholder="Full name" required />
+        </div>
+        <div>
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" placeholder="10-digit mobile number" required />
+        </div>
+        <div>
+          <label for="eventType">Event Type</label>
+          <select id="eventType">
+            <option>Wedding</option>
+            <option>Reception</option>
+            <option>Engagement / Sangeet</option>
+            <option>Haldi / Mehendi</option>
+            <option>Birthday / Anniversary</option>
+            <option>Corporate Event</option>
+          </select>
+        </div>
+        <div>
+          <label for="eventDate">Tentative Date</label>
+          <input type="date" id="eventDate" />
+        </div>
+        <div>
+          <label for="guests">Approx. Guest Count</label>
+          <input type="number" id="guests" placeholder="e.g., 250" min="10" />
+        </div>
+        <div>
+          <label for="venue">Venue / Area in Delhi NCR</label>
+          <input type="text" id="venue" placeholder="e.g., Chhatarpur, Noida, Gurgaon" />
+        </div>
+        <div class="full">
+          <label for="notes">Additional Details</label>
+          <textarea id="notes" placeholder="Share your preferred theme, colors, or special requirements..."></textarea>
+        </div>
+        <div class="full form-actions">
+          <button type="button" class="btn btn-whatsapp" id="sendWhatsApp">Send via WhatsApp</button>
+          <button type="button" class="btn btn-primary" id="sendEmail">Send via Email</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> <strong>City Event Planners</strong> &bull; Delhi NCR &bull; <a href="tel:+919871987893">+91 98719 87893</a> &bull; <a href="mailto:support.cityeventplanners@gmail.com">support.cityeventplanners@gmail.com</a></p>
+  </footer>
+
+  <script>
+    const EVENT_IDEAS = [
+      {
+        id: "royal-mandap",
+        title: "Royal Floral Mandap",
+        category: "wedding",
+        tag: "Wedding",
+        desc: "Grand marigold, rose, and drape mandap styling designed for classic Delhi weddings.",
+        img: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "garden-ceremony",
+        title: "Outdoor Lawn & Fairy Lights",
+        category: "wedding",
+        tag: "Wedding",
+        desc: "Warm canopy lighting, pastel floral aisles, and open-air seating for farmhouse venues.",
+        img: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "grand-reception",
+        title: "Glamorous Reception Stage",
+        category: "reception",
+        tag: "Reception",
+        desc: "Statement stage backdrops, chandeliers, and lounge seating for evening receptions.",
+        img: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "table-decor",
+        title: "Luxury Banquet Table Styling",
+        category: "reception",
+        tag: "Reception",
+        desc: "Curated centerpieces, candlelight, and custom place settings for fine-dining setups.",
+        img: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "corporate-gala",
+        title: "Corporate Gala & Awards Night",
+        category: "celebration",
+        tag: "Corporate",
+        desc: "Stage lighting, branded backdrops, AV coordination, and formal dinner arrangements.",
+        img: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "milestone-party",
+        title: "Milestone Birthdays & Parties",
+        category: "celebration",
+        tag: "Celebration",
+        desc: "Vibrant themed installations, photo booths, and custom entertainment setups.",
+        img: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80"
+      }
+    ];
+
+    const selectedIds = new Set();
+    let activeFilter = "all";
+
+    const grid = document.getElementById("ideasGrid");
+    const selectedList = document.getElementById("selectedList");
+    const noSelectionText = document.getElementById("noSelectionText");
+
+    function renderIdeas() {
+      const items = activeFilter === "all"
+        ? EVENT_IDEAS
+        : EVENT_IDEAS.filter(item => item.category === activeFilter);
+
+      grid.innerHTML = items.map(item => {
+        const isSelected = selectedIds.has(item.id);
+        return `
+          <article class="card ${isSelected ? "selected" : ""}">
+            <img src="${item.img}" alt="${item.title}" loading="lazy" />
+            <div class="card-body">
+              <span class="tag">${item.tag}</span>
+              <h3>${item.title}</h3>
+              <p>${item.desc}</p>
+              <div class="card-footer">
+                <button class="select-btn" onclick="toggleIdea('${item.id}')">
+                  ${isSelected ? "✓ Selected for Quote" : "+ Select for Quotation"}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function toggleIdea(id) {
+      if (selectedIds.has(id)) {
+        selectedIds.delete(id);
+      } else {
+        selectedIds.add(id);
+      }
+      renderIdeas();
+      renderSummary();
+    }
+
+    function renderSummary() {
+      const chosen = EVENT_IDEAS.filter(item => selectedIds.has(item.id));
+      noSelectionText.style.display = chosen.length ? "none" : "block";
+      selectedList.innerHTML = chosen.map(c => `<li>${c.title}</li>`).join("");
+    }
+
+    function buildMessage() {
+      const name = document.getElementById("name").value.trim() || "Not provided";
+      const phone = document.getElementById("phone").value.trim() || "Not provided";
+      const eventType = document.getElementById("eventType").value;
+      const eventDate = document.getElementById("eventDate").value || "Flexible";
+      const guests = document.getElementById("guests").value || "Not specified";
+      const venue = document.getElementById("venue").value.trim() || "Delhi NCR";
+      const notes = document.getElementById("notes").value.trim() || "None";
+      const chosen = EVENT_IDEAS.filter(item => selectedIds.has(item.id)).map(c => c.title).join(", ") || "None selected";
+
+      return [
+        "Hello City Event Planners, I would like a quotation:",
+        `• Name: ${name}`,
+        `• Phone: ${phone}`,
+        `• Event Type: ${eventType}`,
+        `• Date: ${eventDate}`,
+        `• Guests: ${guests}`,
+        `• Venue/Area: ${venue}`,
+        `• Selected Ideas: ${chosen}`,
+        `• Notes: ${notes}`
+      ].join("\n");
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        renderIdeas();
+      });
+    });
+
+    document.getElementById("sendWhatsApp").addEventListener("click", () => {
+      const text = encodeURIComponent(buildMessage());
+      window.open(`https://wa.me/919871987893?text=${text}`, "_blank");
+    });
+
+    document.getElementById("sendEmail").addEventListener("click", () => {
+      const subject = encodeURIComponent("Event Quotation Request - City Event Planners");
+      const body = encodeURIComponent(buildMessage());
+      window.location.href = `mailto:support.cityeventplanners@gmail.com?subject=${subject}&body=${body}`;
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderIdeas();
+  </script>
+</body>
+</html>
